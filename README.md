@@ -39,7 +39,7 @@
 > **Stack:** Node.js • MongoDB • JWT Auth • Cloud Infrastructure
 * **Dynamic Generation:** Built a polymorphic data engine capable of runtime MongoDB schema orchestration.
 * **Hybrid Security:** Engineered a unified authentication matrix using concurrent JWT sessions and persistent API tokens.
-* 🔗 [**Launch Platform**]([https://crudzy.com](https://crudzy.vercel.app/))
+* 🔗 [**Launch Platform**](https://crudzy.vercel.app/)
 
 ### 🎨 **Transform** — AI Diagram Generator
 > **Stack:** Next.js • LLM APIs • Graph Theory • Vector Frameworks
